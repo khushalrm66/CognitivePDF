@@ -1,0 +1,10 @@
+streamlit
+langchain
+langchain-google-genai
+langchain-community
+faiss-cpu
+huggingface-hub
+sentence-transformers
+PyMuPDF
+python-dotenv
+Pillow

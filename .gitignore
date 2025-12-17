@@ -1,0 +1,7 @@
+.env
+__pycache__/
+vector_store/
+chat_history/
+temp.pdf
+users.db
+*.pkl
